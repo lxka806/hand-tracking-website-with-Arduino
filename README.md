@@ -63,13 +63,13 @@ Hand-Tracking/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/lxka806/hand-tracking-website-with-Arduino.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd Hand-Tracking
+cd hand-tracking
 ```
 
 Install dependencies:
